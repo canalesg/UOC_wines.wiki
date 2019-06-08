@@ -16,3 +16,6 @@ El proyecto contiene los siguientes directorios:
 En en directorio raíz se encuentran el fichero: _Practica2_TCVD.html_ que contiene el fichero de salida generado por R en HTML con respuesta a las preguntas formuladas en el enunciado de la práctica y el código R generado para la resolución de cada apartado. De manera adicional se ha creado el fichero _Practica2_TCVD.pdf_, con el mismo contenido en formato PDF.
 
 Licencia El contenido de este proyecto esta licencia bajo la Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, y el código fuente usadoo para mostrar este contenido esta licenciado bajo la MIT license.
+
+## Nota:
+Debido a problemas de incompatibilidad de caracteres al salvar los ficheros RMD en formato UTF-8, se ha decidido omitir tildes y otros caracteres especiales en los ficheros HTML y PDF de salida dado que hacían ilegible parte del contenido de la memoria
