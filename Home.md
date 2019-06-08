@@ -1,9 +1,8 @@
 # UOC_wines
 ## Practica 2 -Tipología y ciclo de vida de los datos aula 1
-## Autores:
-Aida Centelles Ahicart/Gonzalo Canales Nuñez
+## **Autores**: Aida Centelles Ahicart/Gonzalo Canales Nuñez
 
-### Asignatura: Tipologia y ciclo de vida de los datos.
+### **Asignatura**: Tipologia y ciclo de vida de los datos.
 ### Master de Data Science.
 ### Universitat Oberta of Catalunya.
 
